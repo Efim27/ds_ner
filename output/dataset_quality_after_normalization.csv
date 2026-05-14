@@ -1,0 +1,10 @@
+metric,value
+rows,12910.0
+empty_texts,0.0
+duplicate_normalized_texts,247.0
+min_char_len,1.0
+median_char_len,120.0
+max_char_len,1642.0
+min_word_len,1.0
+median_word_len,18.0
+max_word_len,222.0
